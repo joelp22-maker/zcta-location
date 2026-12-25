@@ -1,0 +1,5 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "zcta-location",
+  "description": "Where each of 33,791 US ZIP Code Tabulation Areas is, from the Census Bureau's 2020 ZCTA relationship files and its 2025 Gazetteer: state, county or counties, place or places, internal-point latitude and longitude, and land area in square miles. lookup(zcta) returns null rather than guessing for a ZIP code with no ZCTA; counties and places each carry the share of the ZCTA's land area in them, so the 9,790 ZCTAs that straddle a county line and the 127 that straddle a state line report every one. Each county and place is named as of 2020 and carries nameNow and retired, marking the 19 counties (Connecticut's eight among them) and 256 places the 2025 Gazetteer no longer lists. Also exists, byState, byCounty, findCounty, near(lat, lon, miles), distance(a, b), all and sources, which prints the www2.census.gov address behind every field."
+}
