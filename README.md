@@ -81,6 +81,22 @@ npx zcta-location near 40.7506 -73.9973 2
 npx zcta-location sources
 ```
 
+## Or take the file
+
+The same data as two CSV files in this repository, for anyone who wants a file
+rather than a dependency:
+
+- [`zcta-location.csv`](https://raw.githubusercontent.com/joelp22-maker/zcta-location/main/zcta-location.csv)
+  — 33,791 rows, one per ZCTA: the county and place most of it is in, its state,
+  latitude, longitude, land area, and how many counties it touches.
+- [`zcta-county-shares.csv`](https://raw.githubusercontent.com/joelp22-maker/zcta-location/main/zcta-county-shares.csv)
+  — 46,302 rows, one per ZCTA-county pair, with the share of the ZCTA's land in
+  each county: every straddling ZCTA in full.
+
+In a spreadsheet, `=IMPORTDATA("https://raw.githubusercontent.com/joelp22-maker/zcta-location/main/zcta-location.csv")`.
+Both are written by [`zcta-csv.py`](https://github.com/joelp22-maker/zcta-location/blob/main/zcta-csv.py)
+from the same `data.json` the package ships.
+
 ## A ZCTA is not a ZIP code
 
 This is important and it is why `lookup` returns `null` rather than a guess. A
